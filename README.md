@@ -1,23 +1,12 @@
-# Python 继承
+# Python inheritance
 
 ## 启动
 
 ```bash
-python inheritance.py
+python python-inheritance-demo/*.py
 ```
 
-## 继承
+## 教程
 
-```python
-class Dog(Animal):
-    def speak(self):
-        return "Woof!"
-```
+Python inheritance 示例。
 
-## super()
-
-```python
-class Child(Parent):
-    def __init__(self):
-        super().__init__()
-```
